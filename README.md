@@ -1,5 +1,37 @@
-## Hi there 👋
+## Hi there 👋 I'm Nitya Sonkar
 
+🎓 Mathematics and Computer Technology Student at NIT Patna.
+
+💻 Interested in Web Development, Python and App Development.
+
+🌱 Currently Learning
+
+- HTML, CSS and JavaScript
+- Python Programming
+- C Programming
+- React
+
+🎯 My Goals
+
+- Build practical projects.
+- Improve my development skills.
+- Contribute to open-source projects.
+- Grow as a software developer.
+
+🛠️ Technologies
+
+- HTML
+- CSS
+- JavaScript
+- Python
+- C
+- Git & GitHub
+
+✨ A Little About Me
+
+I enjoy learning new things, solving problems, exploring technology and continuously improving myself.
+
+Learning. Building. Growing. 🚀
 <!--
 **Nitya-Sonkar/Nitya-Sonkar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
